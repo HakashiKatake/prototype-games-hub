@@ -12,6 +12,8 @@ The hub currently features the following prototypes:
 4.  **The Traffic Eraser**: A reverse traffic control game where you delete cars to prevent chaos.
 5.  **CEO Simulator: The Yes/No Guy**: A satirical management sim where you swipe to make high-stakes corporate decisions.
 
+Live link : https://hakashikatake.github.io/prototype-games-hub/
+
 ## 🚀 Getting Started
 
 To run the hub locally:
