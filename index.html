@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototype Games Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <div class="logo">
+                <span class="logo-icon">🎮</span>
+                <h1>Prototype Hub</h1>
+            </div>
+            <nav>
+                <a href="#" class="active">All Games</a>
+                <a href="#">New</a>
+                <a href="#">Popular</a>
+            </nav>
+        </header>
+
+        <main class="content-area">
+            <section class="hero-section">
+                <h2>Welcome to the Lab</h2>
+                <p>Experimental prototypes and satisfying simulations.</p>
+            </section>
+
+            <section class="games-grid" id="games-grid">
+                <!-- Game cards will be injected here -->
+            </section>
+        </main>
+
+        <!-- Game Player Overlay -->
+        <div class="game-overlay" id="game-overlay">
+            <div class="overlay-content">
+                <header class="overlay-header">
+                    <button class="back-btn" id="close-game">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                        Back to Hub
+                    </button>
+                    <h2 id="current-game-title">Game Title</h2>
+                </header>
+                
+                <div class="iframe-container">
+                    <iframe id="game-iframe" src="" frameborder="0"></iframe>
+                </div>
+
+                <div class="game-info">
+                    <h3>Instructions</h3>
+                    <p id="game-instructions">Game instructions go here...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

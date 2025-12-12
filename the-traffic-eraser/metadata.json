@@ -1,0 +1,7 @@
+{
+  "name": "The Traffic Eraser",
+  "description": "A reverse traffic control game where you delete cars to prevent chaos. Features live AI commentary.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CEO Simulator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        background-color: #111827; /* gray-900 */
+        color: #f3f4f6; /* gray-100 */
+        font-family: 'Inter', sans-serif;
+        overflow: hidden; /* Prevent scrolling during swipes */
+        touch-action: none; /* Prevent browser gestures */
+      }
+      /* Custom utility for the card stack effect */
+      .perspective-1000 {
+        perspective: 1000px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  </body>
+</html>

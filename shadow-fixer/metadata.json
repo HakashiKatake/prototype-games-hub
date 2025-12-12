@@ -1,0 +1,5 @@
+{
+  "name": "Shadow Fixer",
+  "description": "A Zen puzzle game where you rotate abstract junk piles to cast recognizable shadows. Features an AI Level Generator powered by Gemini.",
+  "requestFramePermissions": []
+}

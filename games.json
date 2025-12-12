@@ -1,0 +1,37 @@
+[
+    {
+        "id": "idle-vacuum-arcade",
+        "name": "Idle Vacuum Arcade",
+        "description": "A satisfying idle arcade game where you vacuum up messes, sell trash for cash, and upgrade your gear.",
+        "path": "./idle-vacuum-arcade/dist/index.html",
+        "instructions": "Use your mouse or finger to move the vacuum. Collect trash and sell it at the station to earn money. Upgrade your vacuum's capacity and speed."
+    },
+    {
+        "id": "jelly-squeeze",
+        "name": "Jelly Squeeze",
+        "description": "A squishy, wobbly shape-shifting runner game. Hold to squish flat, release to stretch tall.",
+        "path": "./jelly-squeeze/dist/index.html",
+        "instructions": "Hold mouse click or touch to squish your character flat preventing it from hitting high obstacles. Release to stretch tall."
+    },
+    {
+        "id": "shadow-fixer",
+        "name": "Shadow Fixer",
+        "description": "A Zen puzzle game where you rotate abstract junk piles to cast recognizable shadows.",
+        "path": "./shadow-fixer/dist/index.html",
+        "instructions": "Rotate the object until its shadow matches the target shape. Relax and enjoy the satisfying alignment."
+    },
+    {
+        "id": "the-traffic-eraser",
+        "name": "The Traffic Eraser",
+        "description": "A reverse traffic control game where you delete cars to prevent chaos.",
+        "path": "./the-traffic-eraser/dist/index.html",
+        "instructions": "Click on cars to delete them from the road. Prevent traffic jams and collisions. Listen to the AI commentary!"
+    },
+    {
+        "id": "ceo-simulator",
+        "name": "CEO Simulator: The Yes/No Guy",
+        "description": "A swipe-based decision game where you play as a CEO making high-stakes choices with simple gestures.",
+        "path": "./ceo-simulator_-the-yes-no-guy/dist/index.html",
+        "instructions": "Swipe Right for 'Yes', Swipe Left for 'No'. Make decisions that balance your company's stats. Don't get fired!"
+    }
+]
